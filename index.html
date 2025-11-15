@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Provador Virtual IA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+    <style>
+      /* UX upgrade: Centralized Design System using CSS variables */
+      :root {
+        --brand: #0A66FF;
+        --brand-hover: #0A57D9;
+        --brand-active: #0848B3;
+        --bg: #121620; /* Fallback background */
+        --surface: #1f2430;
+        --text: #E8EDF5;
+        --muted: #94A3B8;
+        --ok: #16A34A;
+        --warn: #F59E0B;
+        --err: #EF4444;
+        --info: #0EA5E9;
+        --radius: 14px;
+      }
+
+      body {
+        font-family: 'Inter', sans-serif;
+        /* UX upgrade: Removed the textured background for a cleaner, solid dark look to match the screenshot */
+        background-color: var(--bg);
+        color: var(--text);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.26.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
